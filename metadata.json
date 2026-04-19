@@ -1,0 +1,6 @@
+{
+  "name": "Is It Raining?",
+  "description": "A dead-simple weather checker that tells you if it's raining in any city with a giant YES or NO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
